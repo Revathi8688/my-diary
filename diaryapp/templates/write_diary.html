@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Write My Diary</title>
+
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2>My Diary 📖</h2>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="#">Write Diary</a>
+        </div>
+    </nav>
+
+    <section class="write-section">
+
+        <h2>Dear Diary... ✨</h2>
+
+        <p class="subtitle">
+            Capture your beautiful memories here!
+        </p>
+
+        <form>
+
+            <label>Diary Title</label>
+            <input type="text"
+                   placeholder="Give your day a title...">
+
+            <label>Date</label>
+            <input type="date">
+
+            <label>How are you feeling today?</label>
+
+            <select>
+                <option value="">Select your mood</option>
+                <option>😊 Happy</option>
+                <option>😍 Excited</option>
+                <option>😢 Sad</option>
+                <option>😌 Relaxed</option>
+                <option>😡 Angry</option>
+                <option>🥰 Grateful</option>
+            </select>
+
+            <label>Write Your Memories</label>
+
+            <textarea rows="10"
+                placeholder="Dear Diary, today was..."></textarea>
+
+            <button type="button">
+                Save My Memories ❤️
+            </button>
+
+        </form>
+
+    </section>
+
+    <footer>
+        <p>My Personal Diary | Made with ❤️</p>
+    </footer>
+
+</body>
+</html>

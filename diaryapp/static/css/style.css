@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff5f5;
+    color: #444;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #e8a6b5;
+    color: white;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+/* Welcome Section */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: #ffe1e8;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 20px;
+    color: #873e58;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #c65d7b;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+/* Write Section */
+.write-section {
+    width: 60%;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #e5c4cc;
+}
+
+.write-section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #a34d68;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #e8a6b5;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+form button {
+    width: 100%;
+    padding: 14px;
+    background-color: #c65d7b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* About Section */
+.about {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #ffe1e8;
+}
+
+.about h2 {
+    margin-bottom: 15px;
+    color: #873e58;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #e8a6b5;
+    color: white;
+}

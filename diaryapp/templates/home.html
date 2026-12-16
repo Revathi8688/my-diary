@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My Personal Diary</title>
+
+    {% load static %}
+    <link rel="stylesheet"
+          href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <h2>My Diary 📖</h2>
+
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="{% url 'write_diary' %}">Write Diary</a>
+            <a href="#about">About</a>
+        </div>
+    </nav>
+
+    <!-- Welcome Section -->
+    <section class="hero">
+
+        <h1>Welcome to Your Personal Diary</h1>
+
+        <p>
+            Every day is a new page.
+            Write your memories, thoughts and dreams.
+        </p>
+
+        <a href="{% url 'write_diary' %}" class="btn">
+    Write Your Story
+        </a>
+
+    </section>
+
+    <!-- Write Diary Section -->
+    <section class="write-section" id="write">
+
+        <h2>Write Your Daily Memories ✨</h2>
+
+        <form>
+
+            <input type="text"
+                   placeholder="Enter diary title">
+
+            <input type="date">
+
+            <textarea rows="8"
+                placeholder="Dear Diary, today..."></textarea>
+
+            <button type="button">
+                Save My Diary
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+
+        <h2>About My Diary</h2>
+
+        <p>
+            This is your personal space to express
+            your feelings, save memories and
+            record your everyday experiences.
+        </p>
+
+    </section>
+
+    <footer>
+        <p>Made with ❤️ | My Personal Diary</p>
+    </footer>
+
+</body>
+</html>
